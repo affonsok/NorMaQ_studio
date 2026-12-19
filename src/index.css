@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-canvas: #F6F7F9;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F1F3F6;
+  --color-line: #E2E6EC;
+  --color-line-strong: #CBD2DC;
+  --color-ink: #0F172A;
+  --color-ink-secondary: #334155;
+  --color-ink-muted: #64748B;
+  --color-accent: #1D4ED8;
+  --color-accent-hover: #1E40AF;
+  --color-ok: #15803D;
+  --color-warn: #B45309;
+  --color-danger: #B91C1C;
+  --color-added: #0369A1;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+
+  button, a, select, input, textarea {
+    outline-color: #1D4ED8;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.diff-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.diff-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.diff-scroll::-webkit-scrollbar-thumb {
+  background: #CBD2DC;
+  border-radius: 9999px;
+}
+
+.diff-scroll::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

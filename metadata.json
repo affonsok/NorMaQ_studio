@@ -1,0 +1,6 @@
+{
+  "name": "NorMaQ",
+  "description": "Plataforma corporativa de inteligência normativa, operação industrial ETO, gestão de revisões multi-ano, memória técnica recorrente e ecossistema Microsoft Copilot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
